@@ -1,0 +1,29 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static "css/rigster_form.css" %}">
+    <title>ساخت حساب</title>
+</head>
+<body>
+    <section>
+    <div class = "container-account">
+        <h2>ساخت حساب</h2>
+        <form action="" method = "post">
+            {% csrf_token %}
+            {{ form_rigster }}
+
+            <button type = "submit">ساخت حساب</button>
+            <div style = "display:flex">
+            <p><a href="{% url "forget_password" %}">فراموشی رمز عبور ؟</a></p>
+
+            <p><a href="{% url "login_form" %}">حساب کاربر؟</a></p>
+            </div>
+        </form>
+    </div>
+    </section>
+</body>
+</html>

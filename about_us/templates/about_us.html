@@ -1,0 +1,35 @@
+{% extends "shrade/base.html" %}
+{% load static %}
+
+{% block title %}
+درباره ما
+{% endblock  %}
+
+{% block link %}
+<link rel="stylesheet" href="{% static "css/home.css" %}">
+
+{% endblock  %}
+
+{% block contect %}
+<section>
+    <div class = "container-about">
+        <div class = "item-about">
+            <h2><span>درباره</span>    ی ما </h2>
+            <p>
+                این سایت یکی از مدرن ترین سایت های محصولات ایران است <br>
+                در این سایت ما از هر محصولی همه چیز هستش <br>
+                و ما در این سایت هر محصولی را با قیمت مناسب برای شما قرار داده ایم <br>
+            </p>
+            <hr style = "    margin-top: 3px; margin-bottom: 7px;">
+
+            <div>
+                <img src="{% static "images/instageam.jpg" %}" alt="">
+                <img src="{% static "images/telegram.png" %}" alt="">
+                <img src="{% static "images/facebook.png" %}" alt="">
+            </div>
+
+
+        </div>
+    </div>
+</section>
+{% endblock  %}

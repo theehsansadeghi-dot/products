@@ -1,0 +1,79 @@
+section{
+    margin-top: 15%;
+}
+
+.submit-person{
+    display: flex;
+    background-color: white;
+    border-radius:5px;
+    box-shadow: 1.5px 2px 3px black;
+    height: 300px;
+    width: 900px;
+    justify-content: space-between;
+    margin-right: 13%;
+    margin-top: 15%;
+}
+.submit-person .adress-site{
+    margin-right: 30px;
+    margin-top: 3%;
+}
+.submit-person .adress-site h2 {
+    font-weight: 300;
+}
+.submit-person .adress-site p {
+    font-weight: 800;
+}
+
+.submit-person .adress-site h3 {
+    font-weight: 300;
+}
+
+.submit-person form{
+        margin-top: 15%;
+}
+
+.submit-person form h2{
+    margin-right: 50%;
+}
+
+.submit-person form .input{
+    color: gray;
+    border-radius: 3px;
+    border: 1px solid grey;
+    margin-right: 170px;
+}
+.submit-person form .input1{
+    color: gray;
+    border-radius: 3px;
+    border: 1px solid grey;
+    margin-right: 40px;
+}
+
+
+.submit-person form  .textarea{
+    margin-right: 39%;
+    margin-top: 10%;
+    width: 200px;
+    height: 100px;
+    color: gray;
+    border-radius: 3px;
+    border: 1px solid grey;
+}
+
+.submit-person form button{
+    margin-right: 80%;
+    padding-right: 40px;
+    padding-left: 40px;
+    margin-top: 10px;
+    border: none;
+    color: darkgoldenrod;
+    font-weight: 700;
+    background-color: white;
+    font-size: 17px;
+    transition: all ease-in 0.3s;
+}
+.submit-person form button:hover{
+    background-color: darkgoldenrod;
+    color: white;
+    border-radius: 3px;
+}

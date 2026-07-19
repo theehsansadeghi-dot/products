@@ -1,0 +1,82 @@
+{% extends "shrade/base.html" %}
+{% load static %}
+{% load render_partial %}
+
+{% block title %}
+محصولات
+{% endblock  %}
+
+{% block link %}
+<link rel="stylesheet" href="{% static "css/product_list.css" %}">
+{% endblock  %}
+
+
+
+{% block code %}
+            <form class = "search_container" method = 'GET' action = "{% url "product_list" %}">
+                <input name = "q" type="text" placeholder = "جستجو" value="{{ request.GET.q }}">
+                <button type = "submit">سرج</button>
+            </form>
+{% endblock  %}
+
+{% for product in products %}
+    <p>{{product.title}}</p>
+    {%empty%}
+    <p>محصولی یافت نشد</p>
+{% endfor %}
+
+{% block contect %}
+<section>
+    <h2>محصولات</h2>
+    <div class = "product-flex">
+
+        <div>
+
+        {% render_partial 'product_us.views.categories_page' %}
+
+        {% render_partial 'product_us.views.brands_page' %}
+</div>
+
+
+        <div class = "product-page">
+          {% for product in products %}  
+            <div class = "item-page">
+                <div class = "item-image">
+                    <img src="{{ product.image.url }}" alt="">
+                </div>
+                <div class = "item-text">
+                    <h2>{{product.title}}</h2>
+                    <div>
+                    <h3>قیمت : {{product.price}}</h3>
+                    <del>{{product.price}}</del>
+                    </div>
+                    <div class = "overide">
+                    <span><a href="{% url "product_detail" title=product.title %}">نمایش جزییات</a></span>
+                    </div>
+                </div>
+            </div>
+          {% endfor %}
+
+        </div>
+
+    </div>
+
+
+                <ul class = "menu-list" style = "margin-right:38%">
+                {% if page_obj.has_previous %}
+                <li><a href="?page={{page_obj.previous_page_number}}">قبلی</a></li>
+                {% endif %}
+                
+                {% for pageNumber in paginator.page_range %}
+                <li class="{% if page_obj.number == pageNumber %}active{% endif %}"><a href="?page={{pageNumber}}" hx-get="?page={{pageNumber}}"  hx-target="#product-container"  hx-swap="innerHTML">{{ pageNumber }}</a></li>
+                {% endfor %}
+                
+                {% if page_obj.has_next %}
+                <li><a href="?page={{page_obj.next_page_number}}">بعدی</a></li>
+                {% endif %}
+                </ul>
+
+        {% block footer %}
+        
+        {% endblock  %}
+{% endblock  %}

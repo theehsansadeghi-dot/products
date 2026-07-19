@@ -1,0 +1,167 @@
+section h2{
+    margin-top: -13%;
+    margin-right: 4%;
+    font-weight: 400;
+}
+
+.container-product{
+    background-color: white;
+    border-radius:5px;
+    box-shadow: 1.5px 2px 3px black;
+    height: 100px;
+    width: 200px;
+    justify-content: space-between;
+}
+.container-product .container-brand ul{
+    padding-top: 9%;
+    list-style-type: none;
+    padding-left: 3%;
+}
+.container-brand ul li a{
+    color: black;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.product-flex{
+    display: flex;
+    justify-content: space-between;
+}   
+
+.product-flex .product-page{
+    display: flex;
+    margin-left: 2%;
+    margin-top: -3%;
+}
+.product-flex .item-page{
+    margin-right: 10%;
+}
+.product-flex .item-image img{
+    width: 200px;
+    height: 250px;
+    margin-right: 15%;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.item-page .item-text{
+    margin-top: 18%;
+    margin-right: 23%;
+}
+
+.item-image {
+        border-radius: 12px;
+}
+.item-page .item-text{
+    font-weight: 400;
+    font-size: 15px;
+    margin-top: 10%;
+    margin-right: 58px;
+}
+
+.product-page{
+    margin-top: 10%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.product-page .item-page{
+    background-color:#fff;
+    box-shadow: 1px 6.5px 6.5px rgba(0, 0, 0, 0.277);
+    width: 400px;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-page .item-image{
+    margin-right: 10px
+    
+}
+.product-page .item-text h2{
+    font-weight: 400;
+}
+
+.product-page .item-text div{
+    display: flex;
+    justify-content: space-between;
+}
+
+.product-page .item-text div del{
+    font-weight: 700;
+    font-size: 17px;
+    color: gray;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.item-page .overide{
+    top: 100%;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    left: 0;
+    position: absolute;
+    transition: all ease-out 0.3s;
+  background-color: rgba(58, 58, 58, 0.7);
+}
+
+.item-page:hover .overide{
+    top: 0;
+}
+
+.item-page .item-text .overide span {
+    margin-top: 55%;
+}
+
+.item-page .item-text .overide span a{
+    text-decoration: none;
+    color: darkgoldenrod;
+    transition: all ease-in 0.2s;
+    font-size: 18px;
+
+}
+
+.item-page:hover .item-text .overide span a{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.item-page .item-text .overide span a:hover{
+    border: 1px solid darkgoldenrod;
+    color: white;
+    padding-right: 30px;
+    padding-left: 30px;
+    background-color: darkgoldenrod;
+    border-radius: 5px;
+}
+
+
+.menu-list{
+    margin-right: 37%;
+    margin-top: 50px;
+    display: flex;
+    list-style-type: none;
+
+}
+.menu-list li{
+    margin-right: 20px;
+    background-color: darkgoldenrod;
+    padding-left: 28px;
+    border-radius: 4px;
+    padding-right: 28px;
+    padding-bottom: 13px;
+    padding-top: 13px;
+}
+.menu-list li a{
+    text-decoration: none;
+    font-size: 17px;
+    color: white;
+}
+

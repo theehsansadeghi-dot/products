@@ -1,0 +1,223 @@
+
+html{
+    scroll-behavior: smooth;
+}
+
+.container{
+    display: flex;
+    margin-right: 7%;
+    margin-top: 3%;
+    justify-content: space-evenly;
+}
+
+.container .container-img img{
+    width: 350px;
+    height: 350px;
+}
+
+.container .container-text{
+    margin-top: 5%;
+    margin-left: 5%;
+}
+.container .container-text h2{
+    font-weight: 300;
+    font-size: 34px;
+}
+
+.container .container-text h3{
+    font-size: 25px;
+}
+.container .container-text p{
+    font-size: 18px;
+    font-weight: 400;
+}
+.container .container-text a{
+    padding-left: 30px;
+    padding-right:30px;
+    padding-bottom: 7px;
+    padding-top: 7px;
+    font-weight: bold;
+    margin-right: 15px;
+    background-color: darkgoldenrod;
+    border-radius:5px;
+    color: white;
+    border: none;
+    text-decoration: none;
+}
+
+.container-image{
+    margin-top: 10%;
+    
+}
+.container-image .item-image{
+    margin-left: 8%;
+}
+.container-image .item-image img{
+    width: 400px;
+    height: 250px;
+    margin-right: 15%;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.text-site{
+    margin-top: 15%;
+    margin-right: 23%;
+}
+
+.text-site img{
+    border-radius: 12px;
+}
+.text-site p{
+    font-weight: 400;
+    font-size: 17px;
+    margin-top: 3%;
+}
+.product-page{
+    margin-top: 10%;
+    display: flex;
+    justify-content: space-around;
+}
+.product-page .item-page{
+    background-color:#fff;
+    box-shadow: 1px 6.5px 6.5px rgba(0, 0, 0, 0.277);
+    width: 400px;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+}
+.product-page .item-image{
+    margin-right: 75px
+    
+}
+.product-page .item-image img{
+    width: 220px;
+    height: 300px;
+
+}
+.product-page .item-text {
+    margin-right: 10px;
+
+}
+.product-page .item-text h2{
+    font-weight: 400;
+            margin-top: -33px;
+}
+.product-page .item-text div{
+    display: flex;
+    justify-content: space-evenly;
+}
+.product-page .item-text div del{
+    font-weight: 700;
+    font-size: 17px;
+    color: gray;
+    margin-top: 20px;
+}
+
+.item-page .overide{
+    top: 100%;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    left: 0;
+    position: absolute;
+    transition: all ease-out 0.3s;
+  background-color: rgba(58, 58, 58, 0.7);
+}
+
+.item-page:hover .overide{
+    top: 0;
+}
+.item-page .item-text .overide span{
+    margin-top: 10%;
+}
+.item-page .item-text .overide span a{
+    text-decoration: none;
+    color: darkgoldenrod;
+    transition: all ease-in 0.2s;
+    font-size: 18px;
+}
+.item-page:hover .item-text .overide span a{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.item-page .item-text .overide span a:hover{
+    border: 1px solid darkgoldenrod;
+    color: white;
+    padding-right: 30px;
+    padding-left: 30px;
+    background-color: darkgoldenrod;
+    border-radius: 5px;
+}
+
+.menu-list{
+    margin-right: 37%;
+    margin-top: 50px;
+    display: flex;
+    list-style-type: none;
+
+}
+.menu-list li{
+    margin-right: 20px;
+    background-color: darkgoldenrod;
+    padding-left: 28px;
+    border-radius: 4px;
+    padding-right: 28px;
+    padding-bottom: 13px;
+    padding-top: 13px;
+}
+.menu-list li a{
+    text-decoration: none;
+    font-size: 17px;
+    color: white;
+}
+
+.container-about{
+     display: flex;
+    background-color: white;
+    border-radius:5px;
+    box-shadow: 1.5px 2px 3px black;
+    height: 300px;
+    width: 700px;
+    justify-content: space-between;
+    margin-right: 25%;   
+}
+.item-about{
+    margin-right: 20%;
+    margin-top: 15%;
+}
+.item-about h2 span{
+    color: crimson;
+}
+.item-about h2 , .item-about p{
+    text-align: center;
+}
+.item-about p{
+    font-size: 18px;
+    font-weight: 300;
+    margin-top: 3%;
+}
+.item-about hr{
+    width: 55%;
+}
+
+.item-about div{
+    margin-right: 29%;
+}
+
+.item-about div img{
+    width: 40px;
+    height: 40px;
+    margin-right: 15px;
+}
+
+.hr1{
+    margin-top: 20%;
+}

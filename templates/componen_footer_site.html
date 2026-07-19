@@ -1,0 +1,18 @@
+    <footer>
+        <div class = "footer-flex">
+            <div class = "footer-product">
+                <h2>محصولات</h2>
+                {% for footer in  footers_brand%}
+                <h3>{{footer.brand}}</h3>
+                {% endfor %}
+            </div>
+            <div class = "footer-brand">                
+                <h2>برندها</h2>
+                {% for footer in footers_category %}
+                <h3>{{footer.brand}}</h3>
+                {% endfor %}
+            </div>
+        </div>
+    </footer>
+    <hr class = "hr1" style = "margin-top:5%">
+    <p>این سایت در سال <span>۲۰۲۶</span></p>

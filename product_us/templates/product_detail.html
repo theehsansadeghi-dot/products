@@ -1,0 +1,28 @@
+{% extends "shrade/base.html" %}
+{% load static %}
+
+{% block title %}
+جزییات محصول
+{% endblock  %}
+
+{% block link %}
+<link rel="stylesheet" href="{% static "css/product_detail.css" %}">
+<link rel="stylesheet" href="{% static "css/footers.css" %}">
+{% endblock  %}
+
+{% block contect %}
+<section>
+    <div class = "conainer-detail">
+        <div class = "container-text">
+            <h1>{{ product.title }}</h1>
+            <h2>قیمت : {{ product.price }}</h2>  
+            <p> توضیحات :  {{product.text_description}}</p>
+        </div>
+        <img src="{{ product.image.url }}" alt="">
+    </div>
+        <form action="{% url "add_to_cart" product.id %}" method = "post">
+            {% csrf_token %}
+            <button type = "submit">افزودن به سبد خرید</button>
+        </form>
+</section>
+{% endblock  %}

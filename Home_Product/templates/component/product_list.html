@@ -1,0 +1,37 @@
+    
+    <section>
+        <div class = "product-page">
+          {% for product in products %}  
+            <div class = "item-page">
+                <div class = "item-image">
+                    <img src="{{ product.image.url }}" alt="">
+                </div>
+                <div class = "item-text">
+                    <h2>{{product.title}}</h2>
+                    <div>
+                    <h3>قیمت : {{product.price}}</h3>
+                    <del>{{product.price}}</del>
+                    </div>
+                    <div class = "overide">
+                    <span><a href="{% url "product_detail" title=product.title %}">نمایش جزییات</a></span>
+                    </div>
+                </div>
+            </div>
+          {% endfor %}
+
+        </div>
+    </section>
+
+                <ul class = "menu-list" >
+                {% if page_obj.has_previous %}
+                <li><a href="?page={{page_obj.previous_page_number}}">قبلی</a></li>
+                {% endif %}
+                
+                {% for pageNumber in paginator.page_range %}
+                <li class="{% if page_obj.number == pageNumber %}active{% endif %}"><a href="?page={{pageNumber}}" hx-get="?page={{pageNumber}}"  hx-target="#product-container"  hx-swap="innerHTML">{{ pageNumber }}</a></li>
+                {% endfor %}
+                
+                {% if page_obj.has_next %}
+                <li><a href="?page={{page_obj.next_page_number}}">بعدی</a></li>
+                {% endif %}
+                </ul>

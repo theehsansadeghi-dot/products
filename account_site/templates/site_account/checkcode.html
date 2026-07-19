@@ -1,0 +1,26 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static "css/rigster_form.css" %}">
+    <title>چک کردن کد</title>
+</head>
+<body>
+    <section>
+    <div class = "container-account">
+        <h2> چک کردن کد</h2>
+        <form action="" method = "post">
+            {% csrf_token %}
+            {{ form }}
+
+            <button type = "submit">تایید</button>
+            <p><a href="{% url "rigster_form" %}">ساخت حساب کاربری؟</a></p>
+            
+        </form>
+    </div>
+    </section>
+</body>
+</html>

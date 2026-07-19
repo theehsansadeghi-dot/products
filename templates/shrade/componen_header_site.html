@@ -1,0 +1,16 @@
+        <header>
+        <div class = "flex_container">
+            <h2>EBL</h2>
+            <div class = "menu_container">
+                <ul>
+                    <li><a href="{% url "home_site" %}">خانه</a></li>
+                    <li><a href="{% url "product_list" %}">محصولات</a></li>
+                    <li><a href="{% url "about_us" %}">در باره ما</a></li>
+                    <li><a href="{% url "contact_us" %}">نظرات</a></li>
+                </ul>
+            </div>
+            {% block search %}
+            
+            {% endblock  %}
+        </div>
+    </header>

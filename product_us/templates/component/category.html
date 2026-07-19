@@ -1,0 +1,11 @@
+    <div class = "container-product">
+        <div class = "container-brand">
+            <ul>
+                {% for category in categories %}
+                <li>
+                    <a href="{% url "product_category" cat=category.url_title %}">{{category.title}}</a>
+                </li>
+                {% endfor %}
+            </ul>
+        </div>  
+    </div>

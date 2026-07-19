@@ -1,0 +1,48 @@
+{% load render_partial %}
+<!DOCTYPE html>
+<html lang="" dir = "rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% include "shrade/link.html" %}
+    <title>{% block title %}{% endblock  %}</title>
+    {% block link %}{% endblock  %}
+</head>
+<body>
+    
+    <header>
+        <div class = "flex_container">
+            <h2>EBL</h2>
+            <div class = "menu_container">
+                <ul>
+                    <li><a href="{% url "home_site" %}">خانه</a></li>
+                    <li><a href="{% url "product_list" %}">محصولات</a></li>
+                    <li><a href="{% url "about_us" %}">در باره ما</a></li>
+                    <li><a href="{% url "contact_us" %}">نظرات</a></li>
+                </ul>
+            </div>
+            {% block code %}
+            {% if request.user.is_authenticated %}
+            <a href="{% url "logout_page" %}">خروج</a>
+            {% else %}
+            <div>
+            <a href="{% url "rigster_form" %}">ثبت نام</a>
+            <a href="{% url "login_form" %}">حساب کاربری</a>
+            </div>
+            {% endif %}
+            {% endblock  %}
+        </div>
+    </header>
+
+    {% block contect %}
+    
+    {% endblock  %}
+
+    <hr>
+
+    {% block footer %}
+    {%render_partial 'Home_Product.views.component_render_partial_footer'%}
+    {% endblock  %}
+    
+</body>
+</html>

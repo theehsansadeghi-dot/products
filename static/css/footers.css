@@ -1,0 +1,38 @@
+
+
+hr{
+    margin-top: 15%;
+}
+
+.footer-flex{
+    display:  flex;
+}
+.footer-flex .footer-product{
+    margin-right: 10%;
+}
+.footer-product h2{
+    font-size: 25px;
+    font-weight: 300;
+}
+.footer-product h3{
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.footer-flex .footer-brand{
+    margin-right: 10%;
+}
+.footer-brand h2{
+    font-size: 25px;
+    font-weight: 300;
+}
+.footer-brand h3{
+    font-size: 18px;
+    font-weight: 500;
+}
+p{
+    font-size: 18px;
+}
+p span{
+    color: darkgoldenrod;
+}

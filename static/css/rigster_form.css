@@ -1,0 +1,46 @@
+section{
+    margin-left: 30%;
+    margin-top: 20%;
+    box-shadow: 1px 2px 3px black;
+    background-color: white;
+    width: 25%;
+    padding-bottom: 5%;
+    padding-left: 8%;
+    border: none;
+    border-radius: 10px;
+}
+
+.container-account {
+    padding-top: 5%;
+    padding-right: 5%;
+}
+
+.container-account form .type_account {
+    display: block;
+    margin-bottom: 15px;
+    /* padding-left: 50px; */
+    color: black;
+    border-radius: 14px;
+    border: 1.5px solid gray;
+}
+
+.container-account form button{
+    padding-left: 30px;
+    padding-right:30px;
+    padding-bottom: 7px;
+    padding-top: 7px;
+    font-weight: bold;
+    margin-right: 15px;
+    background-color: darkgoldenrod;
+    border-radius:5px;
+    color: white;
+    border: none;
+    text-decoration: none;
+}
+
+.container-account form p a{
+    font-size: 13px;
+    color: black;
+    text-decoration: none;
+    margin-left: 10px;
+}

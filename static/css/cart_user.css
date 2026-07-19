@@ -1,0 +1,31 @@
+.cart{
+    display: flex;
+    justify-content: space-around;
+}
+.cart-h{
+    margin-top: 6px;
+    width: 90%;
+}
+.cart h2{
+    font-size: 19px;
+        margin-top: 25px;
+    font-weight: 700;
+}
+.cart h3{
+    margin-top: 25px;
+}
+.cart img{
+    margin-top: 8px;
+    height: 58px;
+    border-radius: 4px;
+    width: 44px;
+}
+.cart a{
+        margin-top: 25px;
+    color: black;
+    text-decoration: none;
+}
+.h3{
+    margin-top: 25px;
+    margin-right: 70px;
+}

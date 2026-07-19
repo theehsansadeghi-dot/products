@@ -1,0 +1,28 @@
+{% extends "shrade/base.html" %}
+{% load render_partial %}
+
+{% block title %}
+نظر
+{% endblock  %}
+
+{% block contect %}
+<section>
+    <div class = "submit-person">
+
+        {%render_partial 'contace_us.views.name_site'%}
+
+        <div class = "answer-person">
+            <form action="" method = "post">
+                {% csrf_token %}
+                <h2>ثبت نظر</h2>
+
+                {% for field in form %}
+                {{field}}
+                {% endfor %}
+
+                <button type = "submit">تایید</button>
+            </form>
+        </div>
+    </div>
+</section>
+{% endblock  %}
